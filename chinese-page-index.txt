@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>阿里 Intizar Ali Shah</title>
+<link rel="alternate" hreflang="en" href="../">
+<meta name="description" content="阿里（Intizar Ali Shah），泉州信息工程学院副教授，研究方向为定向凝固Fe–B合金的液态锌腐蚀与空化侵蚀。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1316);--ink:light-dark(#14181c,#e8ecee);--mute:light-dark(#545d66,#a3adb6);
+--line:light-dark(#d9dde1,#2a3238);--panel:light-dark(#f1f3f4,#172025);
+--hot:light-dark(#d9481a,#ff7240);--zn:light-dark(#2a6f7a,#5fb3bf);
+--alloy:light-dark(#c9ced3,#4a545c);--boride:light-dark(#38424b,#1c2328);
+--zeta:light-dark(#8fb7bd,#3f7c85);--gam:light-dark(#d9a441,#b88a30);
+--melt1:light-dark(#e6eef1,#22343c);--melt2:light-dark(#b7cdd4,#3a5660)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Archivo,"Noto Sans SC",system-ui,sans-serif;overflow-x:clip}
+:root.zh body{font-family:"Noto Sans SC",Archivo,system-ui,sans-serif}
+:root:not(.zh) [lang|=zh]{display:none!important}
+:root.zh [lang=en]{display:none!important}
+a{color:var(--zn);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+h1,h2,h3{font-stretch:112%;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,5.2vw,54px);font-weight:800}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;margin-bottom:22px}
+h3{font-size:19px;font-weight:700;margin-bottom:6px;line-height:1.25}
+p{margin:0 0 12px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:18px;min-height:56px}
+nav b{font-stretch:112%;font-size:17px;flex:none}
+nav .links{display:flex;gap:16px;overflow-x:auto;flex:1;scrollbar-width:none}
+nav .links a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;padding:14px 0}
+nav .links a:hover{color:var(--hot)}
+.lang{flex:none;border:1.5px solid var(--ink);border-radius:20px;padding:6px 14px;color:var(--ink);text-decoration:none;font-size:15px;min-height:36px}
+.lang:hover{background:var(--ink);color:var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center}
+.who{display:flex;gap:20px;align-items:center;margin-bottom:22px}
+.who img{width:112px;height:112px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--bg);box-shadow:0 0 0 2px var(--hot)}
+.role{font-size:19px;margin:12px 0 4px;font-weight:600}
+.aff{color:var(--mute);margin-bottom:18px}
+.lede{font-size:17.5px;max-width:58ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btns a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;text-decoration:none;font-weight:600;background:var(--panel);color:var(--ink)}
+.btns a.main{background:var(--hot);color:#fff}
+.btns a:hover{outline:2px solid var(--ink)}
+figure{margin:0}
+.xsec{width:100%;height:auto;display:block}
+.xsec text{font:600 13px Archivo,"Noto Sans SC",sans-serif;fill:var(--ink)}
+.xsec .sm{font-weight:400;font-size:12px;fill:var(--mute)}
+figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.figs{background:var(--ink);color:var(--bg)}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.figs .n{font-size:clamp(34px,4.6vw,56px);font-weight:800;font-stretch:112%;line-height:1}
+.figs .n.a{color:var(--hot)}
+.figs .k{font-size:15px;opacity:.85;margin-top:6px}
+.figs .src{grid-column:1/-1;font-size:13px;opacity:.7}
+.themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.theme{padding:24px 24px 26px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px}
+.theme:nth-child(odd){border-right:1px solid var(--line)}
+.theme:nth-child(even){padding-left:24px}
+.theme svg{width:72px;height:72px}
+.tag{display:inline-block;font-size:13px;background:var(--panel);border-radius:4px;padding:1px 8px;margin-top:4px;color:var(--mute)}
+.tag.on{background:var(--hot);color:#fff}
+.key{background:var(--panel);border-left:4px solid var(--hot);padding:16px 20px;margin-top:28px}
+.key p{margin:0}
+.pubs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.pubs li{background:var(--bg);border-radius:8px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.ga{display:block;width:100%;height:auto;background:var(--melt1);border-bottom:1px solid var(--line)}
+.ga text{font:600 14px Archivo,"Noto Sans SC",sans-serif;fill:var(--ink)}
+.pb{padding:16px 18px 18px}
+.pubs .meta{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--mute);margin-bottom:6px}
+.pubs .meta b{color:var(--ink)}
+.pubs .t{font-weight:600;line-height:1.35}
+.pubs .au{color:var(--mute);font-size:14.5px;margin-top:4px}
+.pubs .au b{color:var(--ink)}
+.pubs .v{font-size:14.5px;font-style:italic;margin-top:2px}
+.first{display:inline-block;background:var(--hot);color:#fff;font-style:normal;font-weight:700;font-size:13px;border-radius:4px;padding:0 7px;margin-left:6px;white-space:nowrap}
+.st{display:inline-block;background:var(--zn);color:#fff;font-size:13px;border-radius:4px;padding:0 7px}
+.pubs h3.sub{grid-column:1/-1;margin:18px 0 0}
+.gal{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,5fr);gap:14px;align-items:start}
+.gal img{width:100%;height:auto;display:block;border-radius:6px}
+.gal figcaption{font-size:14px}
+.conf{display:flex;flex-wrap:wrap;gap:6px 24px;margin-bottom:22px;font-size:16.5px}
+.tl{position:relative;margin-top:8px}
+.axis{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:4px;margin-left:var(--lw)}
+.tl{--lw:clamp(150px,34%,380px)}
+.row{display:grid;grid-template-columns:var(--lw) minmax(0,1fr);align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.row .lab b{display:block;line-height:1.25}
+.row .lab span{font-size:14px;color:var(--mute)}
+.track{position:relative;height:22px;background:var(--panel);border-radius:3px}
+.bar{position:absolute;top:0;bottom:0;border-radius:3px;background:var(--zn)}
+.bar.w{background:var(--hot)}
+.bar i{position:absolute;right:6px;top:1px;font:600 12.5px/20px Archivo,sans-serif;color:#fff;font-style:normal;white-space:nowrap}
+.legend{display:flex;gap:18px;font-size:14px;margin:6px 0 14px;flex-wrap:wrap}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--zn)}
+.legend span.w::before{background:var(--hot)}
+.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 36px;margin-top:26px}
+.notes p{font-size:15.5px}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 36px}
+.skills h3{border-top:2px solid var(--ink);padding-top:10px}
+.skills ul{margin:0;padding-left:18px}
+.skills li{margin-bottom:4px;font-size:15.5px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}
+.repos{list-style:none;padding:0;margin:0}
+.repos li{padding:12px 0;border-bottom:1px solid var(--line)}
+.repos a{font-weight:700}
+.repos span{display:block;font-size:15px;color:var(--mute)}
+.alt{background:var(--panel)}
+footer{background:var(--ink);color:var(--bg)}
+footer a{color:var(--bg)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px}
+.small{font-size:13.5px;opacity:.75}
+@media(max-width:900px){.pubs,.gal{grid-template-columns:minmax(0,1fr)}.hero .wrap,.two,.notes{grid-template-columns:minmax(0,1fr)}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.themes{grid-template-columns:minmax(0,1fr)}.theme:nth-child(odd){border-right:0}.theme:nth-child(even){padding-left:0}footer .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.skills{grid-template-columns:minmax(0,1fr)}.tl{--lw:120px}.row .lab span{display:none}.who img{width:84px;height:84px}nav .links{display:none}}
+@media(prefers-reduced-motion:no-preference){.bub{animation:rise 5s ease-in-out infinite}.bub:nth-of-type(2n){animation-delay:-2s}@keyframes rise{50%{transform:translateY(-6px)}}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <b>I. A. Shah</b>
+  <div class="links">
+    <a href="#research"><span lang="en">Research</span><span lang="zh-CN">研究</span></a>
+    <a href="#publications"><span lang="en">Publications</span><span lang="zh-CN">论文</span></a>
+    <a href="#career"><span lang="en">Career</span><span lang="zh-CN">经历</span></a>
+    <a href="#talks"><span lang="en">Talks</span><span lang="zh-CN">会议</span></a>
+    <a href="#skills"><span lang="en">Skills</span><span lang="zh-CN">技能</span></a>
+    <a href="#teaching"><span lang="en">Teaching</span><span lang="zh-CN">教学</span></a>
+    <a href="#contact"><span lang="en">Contact</span><span lang="zh-CN">联系</span></a>
+  </div>
+  
+  <a class="lang" href="../" lang="zh-CN" hreflang="en">English</a>
+</div></nav>
+
+<header class="band hero"><div class="wrap">
+  <div>
+    <div class="who">
+      <img src="../photo.jpg" alt="Portrait of Intizar Ali Shah">
+      <div>
+        <h1 lang="en">Intizar Ali Shah</h1>
+        <h1 lang="zh-CN">阿里<br><span style="font-size:.55em;font-weight:600">Intizar Ali Shah</span></h1>
+      </div>
+    </div>
+    <p class="role" lang="en">Associate Professor · Materials Science &amp; Engineering</p>
+    <p class="role" lang="zh-CN">副教授 · 材料科学与工程</p>
+    <p class="aff" lang="en">School of Mechanical and Electrical Engineering, Quanzhou University of Information Engineering, Fujian, China · Ph.D., Xi’an Jiaotong University (2025)</p>
+    <p class="aff" lang="zh-CN">泉州信息工程学院 机械与电气工程学院，福建 · 西安交通大学工学博士（2025）</p>
+    <p class="lede" lang="en">I study how alloys fail in molten zinc, the bath used to galvanize steel. My work links the microstructure of directionally solidified Fe–B alloys to the iron–zinc layers that grow on them, and to the damage caused by flowing, vibrating and cavitating liquid metal.</p>
+    <p class="lede" lang="zh-CN">我研究合金在热镀锌液态锌浴中的失效行为，重点关注定向凝固Fe–B合金的微观组织如何影响其表面生成的铁锌金属间化合物层，以及流动、振动和空化液态金属造成的损伤。</p>
+    <div class="btns">
+      <a class="main" href="https://scholar.google.com/citations?user=3quZ4MIAAAAJ">Google Scholar</a>
+      <a href="https://github.com/Shah-shp">GitHub</a>
+      <a href="https://www.linkedin.com/in/intizar-ali-shah-19728a4a/">LinkedIn</a>
+    </div>
+  </div>
+  <figure>
+    <svg class="xsec" viewBox="0 0 640 470" role="img" aria-labelledby="xt">
+      <title id="xt">Cross-section of a directionally solidified Fe–B alloy in flowing liquid zinc, showing Fe₂B lamellae, the Γ and ζ iron–zinc layers, and a collapsing cavitation bubble</title>
+      <defs>
+        <linearGradient id="melt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--melt1)"/><stop offset="1" stop-color="var(--melt2)"/></linearGradient>
+        <linearGradient id="bub" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--bg)"/><stop offset="1" stop-color="var(--melt2)"/></linearGradient>
+        <clipPath id="sub"><rect x="20" y="268" width="600" height="190" rx="4"/></clipPath>
+        <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--zn)"/></marker>
+        <marker id="ah2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--hot)"/></marker>
+      </defs>
+      <!-- liquid zinc -->
+      <rect x="20" y="12" width="600" height="230" rx="4" fill="url(#melt)"/>
+      <path d="M40 60 C140 48 220 72 320 60 S500 50 600 62" stroke="var(--zn)" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+      <path d="M40 110 C150 98 230 122 330 110 S500 100 600 112" stroke="var(--zn)" stroke-width="2" fill="none" opacity=".7" marker-end="url(#ah)"/>
+      <text x="40" y="38">Flowing liquid zinc · 460–550 °C</text>
+      
+      <!-- bubbles -->
+      <circle class="bub" cx="120" cy="165" r="16" fill="url(#bub)" stroke="var(--zn)" stroke-width="1.5"/>
+      <circle class="bub" cx="168" cy="196" r="9" fill="url(#bub)" stroke="var(--zn)" stroke-width="1.5"/>
+      <circle class="bub" cx="250" cy="150" r="11" fill="url(#bub)" stroke="var(--zn)" stroke-width="1.5"/>
+      <circle class="bub" cx="470" cy="128" r="13" fill="url(#bub)" stroke="var(--zn)" stroke-width="1.5"/>
+      <!-- collapsing bubble + microjet -->
+      <path d="M392 168 C362 168 352 196 366 214 C374 224 384 220 392 210 C400 220 410 224 418 214 C432 196 422 168 392 168Z" fill="url(#bub)" stroke="var(--hot)" stroke-width="2"/>
+      <path d="M392 176 L392 246" stroke="var(--hot)" stroke-width="3" marker-end="url(#ah2)"/>
+      <path d="M372 252 q20 -10 40 0" stroke="var(--hot)" stroke-width="2" fill="none"/>
+      <path d="M360 258 q32 -16 64 0" stroke="var(--hot)" stroke-width="1.5" fill="none" opacity=".6"/>
+      <text x="436" y="182">Bubble collapse</text>
+      <text x="436" y="199" class="sm">micro-jet + water-hammer</text>
+      <text x="436" y="215" class="sm">pressure on the surface</text>
+      <!-- vibration -->
+      <path d="M520 86 q8 -12 16 0 t16 0 t16 0 t16 0" stroke="var(--hot)" stroke-width="2" fill="none"/>
+      <text x="520" y="114" class="sm">vibration</text>
+      <!-- substrate -->
+      <g clip-path="url(#sub)">
+        <rect x="20" y="268" width="600" height="190" fill="var(--alloy)"/>
+        <g fill="var(--boride)">
+          <rect x="44" y="268" width="13" height="190"/><rect x="82" y="268" width="11" height="190"/><rect x="118" y="268" width="14" height="190"/>
+          <rect x="156" y="268" width="11" height="190"/><rect x="192" y="268" width="13" height="190"/><rect x="230" y="268" width="12" height="190"/>
+          <rect x="266" y="268" width="14" height="190"/><rect x="304" y="268" width="11" height="190"/><rect x="340" y="268" width="13" height="190"/>
+          <rect x="378" y="268" width="12" height="190"/><rect x="414" y="268" width="14" height="190"/><rect x="452" y="268" width="11" height="190"/>
+          <rect x="488" y="268" width="13" height="190"/><rect x="526" y="268" width="12" height="190"/><rect x="562" y="268" width="14" height="190"/><rect x="600" y="268" width="11" height="190"/>
+        </g>
+        <g fill="#fff" opacity=".22">
+          <rect x="44" y="268" width="3" height="190"/><rect x="118" y="268" width="3" height="190"/><rect x="192" y="268" width="3" height="190"/><rect x="266" y="268" width="3" height="190"/><rect x="340" y="268" width="3" height="190"/><rect x="414" y="268" width="3" height="190"/><rect x="488" y="268" width="3" height="190"/><rect x="562" y="268" width="3" height="190"/>
+        </g>
+      </g>
+      <!-- interface layers -->
+      <rect x="20" y="258" width="600" height="10" fill="var(--gam)"/>
+      <g fill="var(--zeta)" stroke="var(--bg)" stroke-width="1">
+        <path d="M20 258 L20 240 L34 236 L40 258Z M40 258 L44 232 L58 230 L60 258Z M60 258 L64 238 L80 234 L84 258Z M84 258 L88 228 L102 230 L106 258Z M106 258 L110 236 L126 232 L130 258Z M130 258 L134 230 L150 234 L152 258Z M152 258 L156 238 L170 230 L176 258Z M176 258 L180 232 L196 236 L198 258Z M198 258 L202 234 L218 228 L222 258Z M222 258 L226 238 L242 234 L244 258Z M244 258 L248 230 L264 232 L268 258Z M268 258 L272 236 L288 230 L290 258Z M290 258 L294 232 L310 236 L314 258Z M314 258 L318 236 L334 230 L336 258Z M336 258 L340 230 L356 234 L360 258Z"/>
+        <path d="M424 258 L428 236 L444 232 L446 258Z M446 258 L450 230 L466 234 L470 258Z M470 258 L474 236 L490 230 L492 258Z M492 258 L496 232 L512 236 L516 258Z M516 258 L520 236 L536 230 L538 258Z M538 258 L542 230 L558 234 L562 258Z M562 258 L566 236 L582 232 L584 258Z M584 258 L588 232 L604 236 L608 258Z M608 258 L612 238 L620 236 L620 258Z"/>
+      </g>
+      <!-- damaged pit -->
+      <path d="M360 258 C368 276 382 282 392 282 C404 282 416 274 424 258Z" fill="url(#melt)"/>
+      <!-- labels on substrate -->
+      <rect x="30" y="300" width="250" height="56" rx="4" fill="var(--bg)" opacity=".9"/>
+      <text x="42" y="322">DS Fe–B(–Si) alloy</text>
+      <text x="42" y="342" class="sm">aligned Fe₂B lamellae in α-Fe</text>
+      
+      <rect x="430" y="398" width="160" height="40" rx="4" fill="var(--bg)" opacity=".9"/>
+      <text x="440" y="422">[001] growth axis</text>
+      <path d="M598 446 L598 392" stroke="var(--ink)" stroke-width="2"/><path d="M592 398 L598 388 L604 398Z" fill="var(--ink)"/>
+      <!-- layer labels -->
+      
+      
+      
+      <text x="196" y="208">ζ-FeZn₁₃ columnar layer</text>
+      <path d="M192 204 L176 236" stroke="var(--ink)" stroke-width="1"/>
+      
+      
+      <rect x="450" y="276" width="150" height="20" rx="3" fill="var(--bg)" opacity=".9"/><text x="456" y="290" class="sm" fill="var(--ink)">Γ-Fe₃Zn₁₀ + FeSi</text>
+      <path d="M452 286 L440 266" stroke="var(--ink)" stroke-width="1"/>
+    </svg>
+    <figcaption lang="en">What I study, drawn as one cross-section: the alloy, the iron–zinc layers that form on it, and the liquid zinc that attacks it. Original drawing, not to scale.</figcaption>
+    <figcaption lang="zh-CN">研究示意图：定向凝固Fe–B合金、其表面生成的铁锌化合物层，以及流动液态锌中的空化冲击（原创示意，非比例）。</figcaption>
+  </figure>
+</div></header>
+
+<section class="band figs" aria-label="Citation figures"><div class="wrap">
+  <div><div class="n a">161</div><div class="k" lang="en">citations</div><div class="k" lang="zh-CN">总被引次数</div></div>
+  <div><div class="n">6</div><div class="k">h-index</div></div>
+  <div><div class="n">9</div><div class="k" lang="en">published papers</div><div class="k" lang="zh-CN">已发表论文</div></div>
+  <div><div class="n">2024</div><div class="k" lang="en">first-author paper in Corrosion Science</div><div class="k" lang="zh-CN">《Corrosion Science》第一作者论文</div></div>
+  <p class="src" lang="en">Google Scholar profile, 19 December 2026.</p>
+  <p class="src" lang="zh-CN">数据来源：Google Scholar，2026年12月19日。</p>
+</div></section>
+
+<section class="band" id="research"><div class="wrap">
+  <h2 lang="en">Research</h2><h2 lang="zh-CN">研究方向</h2>
+  <div class="themes">
+    <div class="theme">
+      <svg viewBox="0 0 72 72" aria-hidden="true"><rect x="4" y="40" width="64" height="28" fill="var(--alloy)"/><rect x="12" y="40" width="6" height="28" fill="var(--boride)"/><rect x="30" y="40" width="6" height="28" fill="var(--boride)"/><rect x="48" y="40" width="6" height="28" fill="var(--boride)"/><path d="M4 40 L8 28 L16 26 L18 40Z M18 40 L22 24 L30 27 L32 40Z M32 40 L36 26 L44 24 L46 40Z M46 40 L50 27 L58 25 L60 40Z M60 40 L63 28 L68 29 L68 40Z" fill="var(--zeta)"/><rect x="4" y="4" width="64" height="20" fill="var(--melt2)"/></svg>
+      <div>
+        <h3 lang="en">Liquid-zinc corrosion and interfaces</h3><h3 lang="zh-CN">液态锌腐蚀与界面</h3>
+        <p lang="en">How the orientation of Fe₂B and additions such as Si control the Fe–Zn layers (Γ, δ, ζ) that form on alloys for submerged galvanizing hardware such as sink rolls.</p>
+        <p lang="zh-CN">研究Fe₂B晶体取向及Si等合金元素如何调控Fe–Zn金属间化合物层（Γ、δ、ζ）的形成，服务于沉没辊等热镀锌浸没部件。</p>
+      </div>
+    </div>
+    <div class="theme">
+      <svg viewBox="0 0 72 72" aria-hidden="true"><rect x="4" y="54" width="64" height="14" fill="var(--alloy)"/><path d="M36 16 C22 16 18 30 24 38 C28 42 32 40 36 36 C40 40 44 42 48 38 C54 30 50 16 36 16Z" fill="none" stroke="var(--hot)" stroke-width="2.5"/><path d="M36 24 L36 50" stroke="var(--hot)" stroke-width="3"/><path d="M28 56 q8 6 16 0" fill="var(--melt2)"/><path d="M6 10 q4 -6 8 0 t8 0 t8 0" stroke="var(--zn)" stroke-width="2" fill="none"/></svg>
+      <div>
+        <h3 lang="en">Cavitation erosion under vibration</h3><h3 lang="zh-CN">振动条件下的空化侵蚀</h3>
+        <p lang="en">Cavitation and flow damage in high-velocity liquid zinc, and how mechanical vibration frequency changes it, using bubble dynamics (Rayleigh–Plesset) and water-hammer pressure estimates.</p>
+        <p lang="zh-CN">研究高流速液态锌中的空化与流动损伤，以及机械振动频率的影响，结合Rayleigh–Plesset气泡动力学与水锤压力计算进行分析。</p>
+        <span class="tag" lang="en">Manuscripts in preparation</span><span class="tag" lang="zh-CN">论文撰写中</span>
+      </div>
+    </div>
+    <div class="theme">
+      <svg viewBox="0 0 72 72" aria-hidden="true"><rect x="4" y="4" width="64" height="64" rx="4" fill="var(--alloy)"/><circle cx="22" cy="22" r="8" fill="var(--bg)" stroke="var(--boride)" stroke-width="2"/><circle cx="48" cy="30" r="10" fill="var(--bg)" stroke="var(--boride)" stroke-width="2"/><circle cx="28" cy="50" r="9" fill="var(--bg)" stroke="var(--boride)" stroke-width="2"/><path d="M50 52 L64 66" stroke="var(--hot)" stroke-width="3"/><path d="M44 58 L56 66" stroke="var(--hot)" stroke-width="2"/></svg>
+      <div>
+        <h3 lang="en">Wear of ceramic-reinforced iron composites</h3><h3 lang="zh-CN">陶瓷颗粒增强铁基复合材料磨损</h3>
+        <p lang="en">Interfaces and abrasive, slurry and erosive wear of iron and high-chromium cast iron reinforced with zirconia-toughened alumina (ZTA) particles, with collaborators at Xi’an Jiaotong University.</p>
+        <p lang="zh-CN">与西安交通大学合作者共同研究氧化锆增韧氧化铝（ZTA）颗粒增强铁基及高铬铸铁复合材料的界面特征与磨料磨损、浆体冲蚀和冲蚀磨损行为。</p>
+      </div>
+    </div>
+    <div class="theme">
+      <svg viewBox="0 0 72 72" aria-hidden="true"><g fill="var(--zn)"><circle cx="16" cy="16" r="6"/><circle cx="56" cy="16" r="6"/><circle cx="16" cy="56" r="6"/><circle cx="56" cy="56" r="6"/></g><circle cx="36" cy="36" r="8" fill="var(--hot)"/><path d="M16 16 L36 36 L56 16 M16 56 L36 36 L56 56" stroke="var(--ink)" stroke-width="1.5" fill="none"/></svg>
+      <div>
+        <h3 lang="en">Computation and data</h3><h3 lang="zh-CN">计算模拟与数据</h3>
+        <p lang="en">First-principles (DFT) study of Si in Fe–B alloys, CFD of cavitating zinc flow, and machine-learning prediction of corrosion built on curated literature data.</p>
+        <p lang="zh-CN">基于第一性原理（DFT）研究Si在Fe–B合金中的作用，采用CFD模拟空化液态锌流动，并基于文献数据库开展腐蚀行为的机器学习预测。</p>
+        <span class="tag on" lang="en">In progress</span><span class="tag on" lang="zh-CN">进行中</span>
+      </div>
+    </div>
+  </div>
+  <div class="key">
+    <p lang="en"><b>Key finding (Corrosion Science, 2024).</b> In flowing liquid zinc, a directionally solidified Fe–B alloy with 2.5 wt% Si showed the best cavitation erosion resistance. Si leads to alternating Γ-Fe₃Zn₁₀ and FeSi, then a columnar, “rooting-whisker” ζ-FeZn₁₃ layer, which together hold back spalling and cracking of Fe₂B.</p>
+    <p lang="zh-CN"><b>主要发现（《Corrosion Science》，2024）：</b>在流动液态锌中，含2.5 wt% Si的定向凝固Fe–B合金具有最佳的抗空化侵蚀性能。Si促进交替分布的Γ-Fe₃Zn₁₀与FeSi形成，随后生成“根须状”柱状ζ-FeZn₁₃层，共同抑制Fe₂B及腐蚀产物的剥落与开裂。</p>
+  </div>
+</div></section>
+
+<section class="band alt" id="publications"><div class="wrap">
+  <h2 lang="en">Publications</h2><h2 lang="zh-CN">学术论文</h2>
+  <p lang="en">Each paper with a graphical abstract I drew for this site. Published papers as listed on Google Scholar, newest first.</p>
+  <p lang="zh-CN">每篇论文配有为本网站绘制的图形摘要。已发表论文按Google Scholar收录列出，按年份倒序。</p>
+  <ol class="pubs" id="pubs"></ol>
+</div></section>
+
+<section class="band" id="career"><div class="wrap">
+  <h2 lang="en">Career and education</h2><h2 lang="zh-CN">工作与教育经历</h2>
+  <div class="legend"><span class="w" lang="en">Work</span><span class="w" lang="zh-CN">工作</span><span lang="en">Study</span><span lang="zh-CN">学习</span></div>
+  <div class="tl" id="tl"></div>
+  <div class="axis" id="axis"></div>
+  <div class="notes">
+    <p lang="en"><b>Ph.D. thesis:</b> Cavitation erosion of DS Fe–B–Si alloy in flowing liquid zinc under mechanical vibration. State Key Laboratory for Mechanical Behavior of Materials, Xi’an Jiaotong University; supervisor Prof. Ma Shengqiang.</p>
+    <p lang="zh-CN"><b>博士论文：</b>机械振动下定向凝固Fe–B–Si合金在流动液态锌中的空化侵蚀行为。西安交通大学金属材料强度国家重点实验室，导师马胜强教授。</p>
+    <p lang="en"><b>M.Eng. thesis:</b> Corrosion behaviour of NiTi coatings on high-speed steel in artificial seawater, with PVD/magnetron-sputtered coatings studied by Tafel polarization and EIS.</p>
+    <p lang="zh-CN"><b>硕士论文：</b>NiTi涂层对高速钢在人工海水中腐蚀行为的影响；采用PVD/磁控溅射制备涂层，并通过Tafel极化与EIS进行表征。</p>
+    <p lang="en"><b>At Quanzhou:</b> setting up a corrosion research group, with high-temperature zinc immersion and cavitation testing.</p>
+    <p lang="zh-CN"><b>在泉州信息工程学院：</b>组建腐蚀课题组，搭建高温锌浸泡与空化侵蚀实验平台。</p>
+    <p lang="en"><b>In industry:</b> material qualification and failure analysis of structural parts (Karachi), and SolidWorks design work (Wuxi).</p>
+    <p lang="zh-CN"><b>企业经历：</b>结构件进厂验收与失效分析（卡拉奇）；SolidWorks设计优化（无锡）。</p>
+  </div>
+</div></section>
+
+<section class="band" id="talks"><div class="wrap">
+  <h2 lang="en">Conferences and talks</h2><h2 lang="zh-CN">学术会议与报告</h2>
+  <div class="conf"><b lang="en">2024 International Conference on Corrosion Protection and Application (ICCPA 2024)</b><b lang="zh-CN">2024国际腐蚀防护与应用大会（ICCPA 2024）</b><span lang="en">Oral presentation · Chongqing, China · 17–20 May 2024</span><span lang="zh-CN">口头报告 · 中国·重庆 · 2024年5月17–20日</span></div>
+  <div class="gal">
+    <figure><img src="../talk.jpg" alt="Intizar Ali Shah presenting at the ICCPA 2024 podium" loading="lazy"><figcaption lang="en">Presenting at ICCPA 2024</figcaption><figcaption lang="zh-CN">在ICCPA 2024作报告</figcaption></figure>
+    <figure><img src="../certificate.jpg" alt="Receiving the ICCPA 2024 certificate of oral presentation" loading="lazy"><figcaption lang="en">Receiving the certificate of oral presentation</figcaption><figcaption lang="zh-CN">获颁口头报告证书</figcaption></figure>
+    <figure><img src="../discussion.jpg" alt="Discussion during ICCPA 2024" loading="lazy"><figcaption lang="en">Discussion between sessions</figcaption><figcaption lang="zh-CN">会间交流</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band alt" id="skills"><div class="wrap">
+  <h2 lang="en">Skills</h2><h2 lang="zh-CN">核心技能</h2>
+  <div class="skills">
+    <div><h3 lang="en">Liquid-metal corrosion</h3><h3 lang="zh-CN">液态金属腐蚀</h3><ul lang="en"><li>Fe–Zn phases (ζ, δ, η, Fe₂Al₅Znₓ)</li><li>Orientation pinning of corrosion layers</li><li>Sandlin effect; kinetics at 460–550 °C</li></ul><ul lang="zh-CN"><li>Fe–Zn金属间化合物相（ζ、δ、η、Fe₂Al₅Znₓ）</li><li>腐蚀层取向钉扎</li><li>Sandlin效应；460–550 °C动力学</li></ul></div>
+    <div><h3 lang="en">Directional solidification</h3><h3 lang="zh-CN">定向凝固</h3><ul lang="en"><li>Bridgman DS of Fe–B–Si alloys</li><li>[001] Fe₂B texture control</li><li>Lamellar spacing measurement</li></ul><ul lang="zh-CN"><li>Fe–B–Si合金Bridgman定向凝固</li><li>[001] Fe₂B织构控制</li><li>片层间距定量分析</li></ul></div>
+    <div><h3 lang="en">Cavitation and erosion</h3><h3 lang="zh-CN">空化与侵蚀</h3><ul lang="en"><li>Vibration-assisted cavitation testing</li><li>Rayleigh–Plesset bubble dynamics</li><li>Water-hammer pressure calculation</li></ul><ul lang="zh-CN"><li>振动辅助空化试验</li><li>Rayleigh–Plesset气泡动力学</li><li>水锤压力计算</li></ul></div>
+    <div><h3 lang="en">Characterization</h3><h3 lang="zh-CN">表征技术</h3><ul lang="en"><li>SEM-EDS (Tescan VEGA II)</li><li>3D laser confocal microscopy</li><li>XRD; microhardness</li></ul><ul lang="zh-CN"><li>SEM-EDS（Tescan VEGA II）</li><li>三维激光共聚焦显微</li><li>XRD；显微硬度</li></ul></div>
+    <div><h3 lang="en">Coatings and electrochemistry</h3><h3 lang="zh-CN">涂层与电化学</h3><ul lang="en"><li>NiTi PVD coatings</li><li>Tafel polarization; EIS</li><li>Artificial seawater corrosion</li></ul><ul lang="zh-CN"><li>NiTi PVD涂层</li><li>Tafel极化与EIS</li><li>人工海水腐蚀试验</li></ul></div>
+    <div><h3 lang="en">Software and languages</h3><h3 lang="zh-CN">软件与语言</h3><ul lang="en"><li>SolidWorks, ANSYS (basic), Python (ML basics), Image-Pro Plus</li><li>English (C1), Mandarin (professional)</li><li>Urdu and Hindi (native)</li></ul><ul lang="zh-CN"><li>SolidWorks、ANSYS（基础）、Python（机器学习基础）、Image-Pro Plus</li><li>英语（C1）、中文（职业工作用语）</li><li>乌尔都语、印地语（母语）</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band" id="teaching"><div class="wrap two">
+  <div>
+    <h2 lang="en">Teaching and mentoring</h2><h2 lang="zh-CN">教学与人才培养</h2>
+    <p lang="en"><b>Undergraduate courses</b> at Quanzhou University of Information Engineering since September 2025: Materials Science, Engineering Mathematics and Advanced Manufacturing.</p>
+    <p lang="zh-CN"><b>本科教学：</b>自2025年9月起在泉州信息工程学院讲授材料科学基础、工程数学及先进制造。</p>
+    <p lang="en"><b>Lab mentoring</b> at the Xi’an Jiaotong University State Key Laboratory: trained master’s and doctoral students in SEM-EDS, specimen preparation and erosion test methods.</p>
+    <p lang="zh-CN"><b>实验室指导：</b>在西安交通大学国家重点实验室期间，指导硕士、博士研究生开展SEM-EDS操作、试样制备及侵蚀试验。</p>
+    <h3 style="margin-top:22px" lang="en">Certificates</h3><h3 style="margin-top:22px" lang="zh-CN">资质证书</h3>
+    <ul lang="en"><li>IKCEST: IoT Application</li><li>IKCEST: Big Data and AI for Science</li><li>Alumni Ambassador Certificate, Xi’an Jiaotong University</li></ul>
+    <ul lang="zh-CN"><li>IKCEST认证：物联网应用</li><li>IKCEST认证：科学大数据与人工智能</li><li>西安交通大学校友大使证书</li></ul>
+  </div>
+  <div>
+    <h2 lang="en">Code and data</h2><h2 lang="zh-CN">代码与数据</h2>
+    <ul class="repos">
+      <li><a href="https://github.com/Shah-shp/ml-corrosion-database">ml-corrosion-database</a><span lang="en">Literature database of machine-learning corrosion studies: 34 records from 19 papers, each traceable by DOI.</span><span lang="zh-CN">机器学习腐蚀研究文献数据库：19篇论文、34条记录，均可通过DOI溯源。</span></li>
+      <li><a href="https://github.com/Shah-shp/liquid-zinc-cavitation-erosion">liquid-zinc-cavitation-erosion</a><span lang="en">Cavitation erosion of directionally solidified Fe–B–Si alloys in flowing liquid zinc.</span><span lang="zh-CN">定向凝固Fe–B–Si合金在流动液态锌中的空化侵蚀。</span></li>
+      <li><a href="https://github.com/Shah-shp/periodic-layered-structures-review">periodic-layered-structures-review</a><span lang="en">Review of periodic layered structures in Fe–Cr–B borides in molten Al and Zn, and ML prediction of corrosion.</span><span lang="zh-CN">综述：Fe–Cr–B硼化物在熔融Al/Zn中的周期性层状结构及腐蚀机器学习预测。</span></li>
+      <li><a href="https://github.com/Shah-shp/twinning-literature-regression">twinning-literature-regression</a><span lang="en">Python analysis of 165 papers on twinning, 1951–2024.</span><span lang="zh-CN">Python分析1951–2024年间165篇孪晶相关文献。</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<footer class="band" id="contact"><div class="wrap">
+  <div>
+    <h2 lang="en">Contact</h2><h2 lang="zh-CN">联系方式</h2>
+    <p lang="en">School of Mechanical and Electrical Engineering, Quanzhou University of Information Engineering, Quanzhou, Fujian, China</p>
+    <p lang="zh-CN">福建省泉州市 泉州信息工程学院 机械与电气工程学院</p>
+    <p><a href="mailto:intizaralishah@qzuie.edu.cn">intizaralishah@qzuie.edu.cn</a></p>
+    <p class="small" lang="en">Open to collaboration on liquid-metal corrosion, cavitation erosion and alloy design for galvanizing.</p>
+    <p class="small" lang="zh-CN">欢迎在液态金属腐蚀、空化侵蚀及热镀锌用合金设计等方向开展合作。</p>
+  </div>
+  <div>
+    <p><a href="https://scholar.google.com/citations?user=3quZ4MIAAAAJ">Google Scholar</a></p>
+    <p><a href="https://github.com/Shah-shp">GitHub</a></p>
+    <p><a href="https://www.linkedin.com/in/intizar-ali-shah-19728a4a/">LinkedIn</a></p>
+    <p class="small" lang="en">Updated December 2026</p><p class="small" lang="zh-CN">更新于2026年12月</p>
+  </div>
+</div></footer>
+
+<script>
+{
+const pubs=[
+ {g:"qd",y:2026,t:"Impact of cobalt-assisted synthesis on the optical response, surface cobalt and degradation behavior of CsPbBr₃ quantum dots",a:"I Ahmad, N Wazir, IA Shah, N Shahzadi, H Aziz, Y Iqbal, T Muhmood",v:"Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy, 128457",c:0},
+ {g:"pof",y:2025,t:"POF helical structure: a non-contact approach for wide-range force measurements based on the coupling method",a:"S Hussain, A Ghaffar, MA Kazi, HM Alshehri, Y Jianping, SJ Abbasi, … IA Shah",v:"Measurement Science and Technology 36 (3), 035003",c:5},
+ {g:"corr",y:2024,f:1,t:"Effect of Si and prolonged time on interfacial morphologies and cavitation erosion behavior of directionally solidified Fe-B alloy in flowing liquid zinc",a:"IA Shah, P Lv, S Ma, Y Luo, Y Liu, X Cui, P Guo, J Xing",v:"Corrosion Science 236, 112281",c:9,u:"https://doi.org/10.1016/j.corsci.2024.112281"},
+ {g:"dfam",y:2024,t:"A framework for FDM-based DFAM: Key enabling technologies for knowledge-based design",a:"A Haruna, K Noman, Y Li, IA Shah",v:"Journal of Physics: Conference Series 2762 (1), 012087",c:8},
+ {g:"ztaCr",y:2022,t:"Interfacial characterization and erosive wear performance of zirconia toughened alumina ceramics particles reinforced high chromium white cast irons composites",a:"C Li, Y Li, J Shi, B Li, Y Gao, R Goei, Y Li, IA Shah, K Wu, S Zhao, AIY Tok",v:"Tribology International 165, 107262",c:69},
+ {g:"ztaFe",y:2022,t:"Interfacial characteristics and wear performances of iron matrix composites reinforced with zirconia-toughened alumina ceramic particles",a:"C Li, Y Li, J Shi, B Li, Y Du, R Goei, Y Gao, IA Shah, S Zhao, AIY Tok",v:"Ceramics International 48 (1), 1293–1305",c:48},
+ {g:"siFeB",y:2022,t:"Effect of silicon content on microstructures and properties of directionally solidified Fe-B alloy",a:"P Guo, S Ma, X He, IA Shah, P Lv, H Chen, J Xing, L Xu, J Zhang",v:"Materials 15 (17), 5937",c:8},
+ {g:"ztap",y:2022,t:"Elucidation of abrasive wear and slurry erosion behavior of Fe matrix composites reinforced with metallic coating modified ZTAP ceramics",a:"C Li, J Shi, Y Li, Y Li, R Goei, Y Gao, IA Shah, S Zhao, A Tok",v:"Composite Interfaces 29 (8), 877–897",c:8},
+ {g:"tafel",y:2022,t:"Analysis of Tafel polarization scans of Magnesium-Steel galvanic couple under different corrosive environments at various temperatures",a:"MF Riaz, M Samiuddin, M Farooq, IA Shah",v:"Revista de Metalurgia 58 (2), e220",c:6}
+];
+const prep=[
+ {g:"vib",t:"Effect of vibration frequency and Fe₂B orientation on cavitation erosion of directionally solidified Fe–B alloy in high-flow liquid zinc"},
+ {g:"al",t:"Synergistic effect of Al addition and dynamic flow on interfacial characteristics of directionally solidified Fe–B alloy in flowing liquid zinc"}
+];
+const V=k=>`var(--${k})`;
+const arrow=(x1,y1,x2,y2,c='hot',w=2.5)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${V(c)}" stroke-width="${w}"/><path d="M0 0L-9 -5L-9 5Z" fill="${V(c)}" transform="translate(${x2} ${y2}) rotate(${Math.atan2(y2-y1,x2-x1)*180/Math.PI})"/>`;
+const lam=(x,y,w,h,n,gap)=>Array.from({length:n},(_,i)=>`<rect x="${x+i*gap}" y="${y}" width="${gap*0.35}" height="${h}" fill="${V('boride')}"/>`).join('');
+const zeta=(x,y,w,n)=>Array.from({length:n},(_,i)=>{const a=x+i*w/n,b=a+w/n,h=14+((i*7)%9);return`<path d="M${a} ${y} L${a+2} ${y-h} L${b-3} ${y-h-3} L${b} ${y}Z" fill="${V('zeta')}" stroke="${V('bg')}" stroke-width="1"/>`}).join('');
+const bub=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${V('bg')}" stroke="${V('zn')}" stroke-width="1.5"/>`;
+const T=(x,y,t,a='start',c='ink')=>`<text x="${x}" y="${y}" text-anchor="${a}" style="fill:${V(c)}">${t}</text>`;
+const G={
+qd:()=>`${[[40,70],[95,50],[70,115],[130,105]].map(([x,y],i)=>`<g transform="translate(${x} ${y})"><rect x="-20" y="-20" width="40" height="40" rx="5" fill="#3cb96a" opacity="${1-i*.18}"/><rect x="-20" y="-20" width="40" height="8" rx="4" fill="#fff" opacity=".3"/>${i<2?`<circle cx="14" cy="-14" r="6" fill="${V('zn')}"/>`:''}</g>`).join('')}
+${T(150,40,'Co on QD surface','start','zn')}${arrow(150,46,112,38,'zn',1.5)}
+<path d="M190 85 q10 -12 20 0 t20 0 t20 0" stroke="#3cb96a" stroke-width="3" fill="none"/>${T(195,112,'green emission')}
+${[1,.7,.45,.25].map((o,i)=>`<rect x="${150+i*28}" y="130" width="20" height="20" rx="3" fill="#3cb96a" opacity="${o}"/>`).join('')}${T(150,165,'degrades over time')}`,
+pof:()=>`<rect x="30" y="80" width="200" height="22" rx="11" fill="${V('alloy')}"/>${Array.from({length:9},(_,i)=>`<path d="M${40+i*22} 74 q11 17 0 34" stroke="${V('hot')}" stroke-width="4" fill="none"/>`).join('')}
+${arrow(4,91,30,91,'zn')}${T(4,70,'light in')}${arrow(232,91,300,91,'zn')}${T(300,70,'signal out','end')}${arrow(130,20,130,66,'ink',3)}${T(140,36,'force F')}${T(30,140,'helical plastic optical fibre')}${T(30,160,'coupling-based, non-contact')}`,
+corr:()=>`<rect x="0" y="0" width="320" height="95" fill="${V('melt2')}" opacity=".5"/>${arrow(20,25,120,25,'zn')}${T(20,18,'flowing Zn')}
+${bub(200,40,12)}<path d="M248 30 c-14 0 -18 14 -12 22 c4 4 8 3 12 -2 c4 5 8 6 12 2 c6 -8 2 -22 -12 -22z" fill="${V('bg')}" stroke="${V('hot')}" stroke-width="2"/>${arrow(248,40,248,84)}
+<rect x="0" y="100" width="320" height="70" fill="${V('alloy')}"/>${lam(10,100,310,70,14,23)}<rect x="0" y="94" width="320" height="6" fill="${V('gam')}"/>${zeta(0,94,320,16)}
+<rect x="8" y="118" width="236" height="44" rx="4" fill="${V('bg')}" opacity=".92"/>${T(16,136,'DS Fe–B + 2.5 wt% Si')}${T(16,154,'Γ + FeSi, then columnar ζ','start','hot')}`,
+dfam:()=>`${[['Design',6],['Knowledge',114],['FDM print',222]].map(([t,x],i)=>`<rect x="${x}" y="22" width="94" height="36" rx="6" fill="${i==1?V('hot'):V('bg')}" stroke="${V('ink')}" stroke-width="1.5"/><text x="${x+47}" y="45" text-anchor="middle" style="fill:${i==1?'#fff':V('ink')}">${t}</text>`).join('')}${arrow(100,40,113,40,'ink',1.5)}${arrow(208,40,221,40,'ink',1.5)}
+<path d="M150 80 h40 l-8 22 h-24z" fill="${V('boride')}"/><rect x="164" y="102" width="12" height="10" fill="${V('hot')}"/>${[0,1,2,3,4].map(i=>`<rect x="${100+i*4}" y="${150-i*9}" width="${140-i*8}" height="8" rx="3" fill="${V('zn')}" opacity="${.5+i*.1}"/>`).join('')}${T(20,100,'nozzle')}${arrow(60,96,146,96,'ink',1)}`,
+ztaCr:()=>`<rect x="0" y="105" width="320" height="65" fill="${V('alloy')}"/>${[[40,130,12],[100,145,10],[160,125,13],[225,140,11],[285,128,12]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${V('bg')}" stroke="${V('boride')}" stroke-width="2"/>`).join('')}
+${[[60,20],[130,10],[200,24],[270,12]].map(([x,y])=>`<circle cx="${x}" cy="${y+8}" r="6" fill="${V('gam')}"/>`+arrow(x+6,y+16,x+34,y+84,'hot',2)).join('')}${T(8,64,'erodent','start','hot')}<rect x="6" y="150" width="206" height="20" rx="3" fill="${V('bg')}" opacity=".85"/>${T(10,165,'ZTA in high-Cr cast iron')}`,
+ztaFe:()=>`<rect x="0" y="0" width="190" height="170" fill="${V('alloy')}"/>${[[40,40,16],[120,50,20],[60,120,18],[150,130,14]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${V('bg')}" stroke="${V('boride')}" stroke-width="2"/>`).join('')}
+<circle cx="120" cy="50" r="27" fill="none" stroke="${V('hot')}" stroke-width="2"/><circle cx="255" cy="70" r="50" fill="${V('alloy')}" stroke="${V('hot')}" stroke-width="2"/><path d="M220 70 a35 35 0 0 1 70 0z" fill="${V('bg')}"/><path d="M220 70 h70" stroke="${V('hot')}" stroke-width="3"/>${arrow(147,50,203,60,'hot',1.5)}${T(255,140,'interface','middle')}${T(255,160,'Fe matrix + ZTA','middle','mute')}`,
+siFeB:()=>`${[0,1,2].map(i=>`<g transform="translate(${18+i*102} 18)"><rect width="86" height="100" fill="${V('alloy')}"/>${lam(4,0,86,100,7-i,12+i*2).replace(/height="100"/g,'height="100"')}</g>${T(61+i*102,136,['low Si','mid Si','high Si'][i],'middle')}`).join('')}${arrow(18,150,302,150,'zn')}${T(160,170,'Si content','middle','zn')}`,
+ztap:()=>`<rect x="0" y="80" width="320" height="90" fill="${V('alloy')}"/>${[[70,125],[170,135],[260,120]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="22" fill="${V('gam')}"/><circle cx="${x}" cy="${y}" r="16" fill="${V('bg')}" stroke="${V('boride')}" stroke-width="1.5"/>`).join('')}
+${T(70,170,'metal coat','middle')}<path d="M10 40 q40 -20 80 0 t80 0" stroke="${V('zn')}" stroke-width="3" fill="none"/>${[[40,50],[100,30],[150,48]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="4" fill="${V('boride')}"/>`).join('')}${T(10,22,'slurry')}
+<path d="M220 30 l60 0 l-10 30 l-40 0z" fill="${V('boride')}"/>${arrow(250,62,250,94,'hot')}${T(286,22,'abrasive','end')}`,
+tafel:()=>`<rect x="14" y="60" width="130" height="96" rx="4" fill="${V('melt2')}" opacity=".6"/><rect x="34" y="40" width="22" height="100" fill="${V('alloy')}" stroke="${V('ink')}"/><rect x="102" y="40" width="22" height="100" fill="${V('boride')}"/><path d="M45 40 v-20 h68 v20" stroke="${V('hot')}" stroke-width="2" fill="none"/>${T(45,152,'Mg','middle')}${T(113,152,'steel','middle')}${T(79,14,'e⁻','middle','hot')}
+<path d="M180 20 v130 h130" stroke="${V('ink')}" stroke-width="1.5" fill="none"/><path d="M190 30 L250 95 L300 40" stroke="${V('zn')}" stroke-width="3" fill="none"/><path d="M190 60 L250 110 L300 70" stroke="${V('hot')}" stroke-width="3" fill="none"/>${T(245,165,'log i','middle')}${T(176,18,'E','end')}${T(262,128,'T ↑','start','hot')}`,
+vib:()=>`<rect x="0" y="0" width="320" height="85" fill="${V('melt2')}" opacity=".5"/>${arrow(20,22,140,22,'zn')}${T(20,15,'high-flow Zn')}${bub(190,45,10)}${bub(225,60,7)}
+<path d="M240 20 q7 -10 14 0 t14 0 t14 0" stroke="${V('hot')}" stroke-width="2.5" fill="none"/>${T(312,48,'frequency','end')}
+<rect x="10" y="90" width="140" height="58" fill="${V('alloy')}"/>${lam(14,90,140,58,7,20)}<rect x="170" y="90" width="140" height="58" fill="${V('alloy')}"/>${[0,1,2,3].map(i=>`<rect x="170" y="${96+i*13}" width="140" height="5" fill="${V('boride')}"/>`).join('')}
+${T(80,169,'Fe₂B ⊥ surface','middle')}${T(240,169,'Fe₂B ∥ surface','middle')}`,
+al:()=>`<rect x="0" y="0" width="320" height="95" fill="${V('melt2')}" opacity=".5"/>${arrow(20,25,150,25,'zn')}${T(20,18,'flowing Zn bath')}${[[200,30],[230,55],[265,32],[290,60]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="12" fill="${V('hot')}"/><text x="${x}" y="${y+5}" text-anchor="middle" style="fill:#fff;font-size:13px">Al</text>`).join('')}
+<rect x="0" y="100" width="320" height="70" fill="${V('alloy')}"/>${lam(10,100,310,70,14,23)}<rect x="0" y="88" width="320" height="12" fill="${V('gam')}"/><rect x="80" y="120" width="160" height="22" rx="3" fill="${V('bg')}" opacity=".85"/>${T(160,136,'interface under flow','middle')}`
+};
+const ga=k=>`<svg class="ga" viewBox="0 0 320 175" role="img" aria-label="Graphical abstract">${G[k]()}</svg>`;
+
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+document.getElementById('pubs').innerHTML=pubs.map(p=>`<li>${ga(p.g)}<div class="pb"><div class="meta"><span>${p.y}${p.f?'<span class="first" lang="en">★ First author</span><span class="first" lang="zh-CN">★ 第一作者</span>':''}</span><span><b>${p.c}</b> <span lang="en">citations</span><span lang="zh-CN">次被引</span></span></div><div class="t">${p.u?`<a href="${esc(p.u)}">${esc(p.t)}</a>`:esc(p.t)}</div><div class="au">${esc(p.a).replace('IA Shah','<b>IA Shah</b>')}</div><div class="v">${esc(p.v)}</div></div></li>`).join('')+`<h3 class="sub"><span lang="en">Manuscripts in preparation</span><span lang="zh-CN">撰写中的论文</span></h3>`+prep.map(p=>`<li>${ga(p.g)}<div class="pb"><div class="meta"><span><span class="st" lang="en">In preparation</span><span class="st" lang="zh-CN">撰写中</span><span class="first" lang="en">★ First author</span><span class="first" lang="zh-CN">★ 第一作者</span></span></div><div class="t">${esc(p.t)}</div><div class="au"><b>IA Shah</b> <span lang="en">et al.</span><span lang="zh-CN">等</span></div></div></li>`).join('');
+
+const t0=2007,t1=2027;
+const tl=[
+ {s:2025.67,e:2026.97,w:1,en:"Associate Professor",zh:"副教授",den:"Quanzhou Univ. of Information Engineering",dzh:"泉州信息工程学院",yr:"2025–"},
+ {s:2019.67,e:2025.5,en:"Ph.D., Materials Science & Engineering",zh:"工学博士，材料科学与工程",den:"Xi’an Jiaotong University",dzh:"西安交通大学",yr:"2019–2025"},
+ {s:2019,e:2019.67,w:1,en:"Mechanical Engineer",zh:"机械工程师",den:"Meida Electromechanical, Wuxi",dzh:"梅达机电有限公司，无锡",yr:"2019"},
+ {s:2016.67,e:2018.5,en:"M.Eng., Mechanical Engineering",zh:"工学硕士，机械工程",den:"Xi’an Jiaotong University",dzh:"西安交通大学",yr:"2016–2018"},
+ {s:2011.5,e:2016.5,w:1,en:"Material Engineer",zh:"材料工程师",den:"Alijumani Enterprises, Karachi",dzh:"Alijumani Enterprises，卡拉奇",yr:"2011–2016"},
+ {s:2007.67,e:2011.5,en:"B.Eng., Materials Engineering",zh:"工学学士，材料工程",den:"NED University, Karachi",dzh:"NED工程与技术大学，卡拉奇",yr:"2007–2011"}
+];
+const pc=x=>((x-t0)/(t1-t0)*100).toFixed(2);
+document.getElementById('tl').innerHTML=tl.map(r=>`<div class="row"><div class="lab"><b lang="en">${r.en}</b><b lang="zh-CN">${r.zh}</b><span lang="en">${r.den}</span><span lang="zh-CN">${r.dzh}</span></div><div class="track"><div class="bar${r.w?' w':''}" style="left:${pc(r.s)}%;width:${(pc(r.e)-pc(r.s)).toFixed(2)}%" title="${r.yr}"><i>${(r.e-r.s)>=2.5?r.yr:''}</i></div></div></div>`).join('');
+document.getElementById('axis').innerHTML=[2007,2011,2015,2019,2023,2027].map(y=>`<span>${y}</span>`).join('');
+
+
+document.querySelectorAll('nav .links a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'})}));
+}
+</script>
+</body>
+</html>
